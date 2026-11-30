@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-23",
-  "name": "Bug Slime",
-  "icon": "🟢",
+  "date": "2026-11-30",
+  "name": "Typo Bat",
+  "icon": "🦇",
   "rarity": 1,
-  "type": "Water",
+  "type": "Wind",
   "title": "",
   "speech": "",
-  "lv": 8,
-  "hp": 104,
-  "max_hp": 104,
+  "lv": 5,
+  "hp": 56,
+  "max_hp": 56,
   "logs": []
 }

@@ -7,7 +7,9 @@
   "title": "",
   "speech": "",
   "lv": 22,
-  "hp": 177,
+  "hp": 146,
   "max_hp": 177,
-  "logs": []
+  "logs": [
+    "hamutaro-46 dealt 31 damage!"
+  ]
 }

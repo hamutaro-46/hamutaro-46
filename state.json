@@ -1,16 +1,13 @@
 {
-  "date": "2026-12-07",
-  "name": "Env Variable Ninja",
-  "icon": "🥷",
-  "rarity": 2,
-  "type": "Stealth",
+  "date": "2026-12-14",
+  "name": "Semicolon Spider",
+  "icon": "🕷️",
+  "rarity": 1,
+  "type": "Dark",
   "title": "",
   "speech": "",
-  "lv": 22,
-  "hp": 118,
-  "max_hp": 177,
-  "logs": [
-    "hamutaro-46 dealt 28 damage!",
-    "hamutaro-46 dealt 31 damage!"
-  ]
+  "lv": 11,
+  "hp": 110,
+  "max_hp": 110,
+  "logs": []
 }
